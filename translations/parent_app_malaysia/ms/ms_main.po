@@ -11,7 +11,7 @@ msgstr ""
 "Language-Team: Malay\n"
 "\n"
 "Language: ms_MY\n"
-"PO-Revision-Date: 2026-12-15 11:15\n"
+"PO-Revision-Date: 2026-12-17 11:56\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -132,6 +132,21 @@ msgstr "Terengganu"
 msgctxt "data_list"
 msgid "Other location"
 msgstr "Lokasi lain"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Oops"
+msgstr "Oops"
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Something went wrong. Please check your connection and try again."
+msgstr "Terdapat masalah teknikal. Sila semak sambungan internet anda dan cuba semula."
+
+#. type=data_list
+msgctxt "data_list"
+msgid "Try again"
+msgstr "Cuba sekali lagi"
 
 #. type=data_list
 msgctxt "data_list"
@@ -12669,11 +12684,6 @@ msgstr "Naungan Kasih"
 
 #. type=global
 msgctxt "global"
-msgid "5 December 2024"
-msgstr "5 Disember 2024"
-
-#. type=global
-msgctxt "global"
 msgid "Tap and choose"
 msgstr "Klik dan pilih"
 
@@ -13456,11 +13466,6 @@ msgstr "Selamat datang!"
 
 #. type=global
 msgctxt "global"
-msgid "Continue"
-msgstr "Teruskan"
-
-#. type=global
-msgctxt "global"
 msgid "You’re all set!"
 msgstr "Anda sudah sedia!"
 
@@ -13468,6 +13473,11 @@ msgstr "Anda sudah sedia!"
 msgctxt "global"
 msgid "Your profile is complete, and you’re ready to begin!"
 msgstr "Profil anda sudah siap, anda sedia untuk bermula!"
+
+#. type=global
+msgctxt "global"
+msgid "Continue"
+msgstr "Teruskan"
 
 #. type=global
 msgctxt "global"
@@ -13483,6 +13493,12 @@ msgstr "Terdapat masalah teknikal. Sila semak sambungan internet anda dan cuba s
 msgctxt "global"
 msgid "Try again"
 msgstr "Cuba sekali lagi"
+
+#. type=global
+#. The string @global.legal_last_updated should not be translated.
+msgctxt "global"
+msgid "Last updated: @global.legal_last_updated"
+msgstr "Kemas kini terakhir: @global.legal_last_updated"
 
 #. type=global
 msgctxt "global"
@@ -13608,6 +13624,11 @@ msgstr ""
 "**Helo! Saya @fields.facilitator_name. Terima kasih kerana berada di sini.**\n"
 "\n"
 "Saya akan menemani anda belajar melalui @global.app_name. Sebentar lagi, saya akan tanya beberapa soalan supaya pembelajaran anda dapat disesuaikan mengikut keperluan anda!"
+
+#. type=global
+msgctxt "global"
+msgid "15 December 2026"
+msgstr "15 Disember 2026"
 
 #. type=global
 #. The string @global.app_name! should not be translated.
