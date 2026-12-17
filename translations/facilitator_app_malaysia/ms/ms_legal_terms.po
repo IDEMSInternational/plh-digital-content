@@ -11,7 +11,7 @@ msgstr ""
 "Language-Team: Malay\n"
 "\n"
 "Language: ms_MY\n"
-"PO-Revision-Date: 2026-12-17 13:46\n"
+"PO-Revision-Date: 2026-12-17 15:00\n"
 
 #. type=data_list
 msgctxt "data_list"
@@ -196,16 +196,9 @@ msgstr "Hubungi Kami"
 #. The following strings should not be translated: 
 #.      @global.terms_and_conditions,
 #.      <apps@idems.international>.
-#.      @global.deployment_terms_text**
 msgctxt "data_list"
-msgid ""
-"If you have any questions or suggestions about our @global.terms_and_conditions, do not hesitate to contact us at <apps@idems.international>.\n"
-"\n"
-"**Last updated: @global.deployment_terms_text**"
-msgstr ""
-"Jika anda mempunyai sebarang soalan atau cadangan tentang @global.terms_and_conditions kami, jangan teragak-agak untuk menghubungi kami di <apps@idems.international>.\n"
-"\n"
-"**Terakhir dikemas kini: @global.deployment_terms_text**"
+msgid "If you have any questions or suggestions about our @global.terms_and_conditions, do not hesitate to contact us at <apps@idems.international>."
+msgstr "Jika anda mempunyai sebarang soalan atau cadangan tentang @global.terms_and_conditions kami, jangan teragak-agak untuk menghubungi kami di <apps@idems.international>."
 
 #. type=global
 msgctxt "global"
@@ -216,11 +209,6 @@ msgstr "Terma & Syarat"
 msgctxt "global"
 msgid "Privacy Policy"
 msgstr "Dasar Privasi"
-
-#. type=template
-msgctxt "template"
-msgid "You can only move on and access the app if you provide your consent."
-msgstr "Anda hanya boleh meneruskan dan mengakses aplikasi jika anda memberikan persetujuan anda."
 
 #. type=template
 #. The following strings should not be translated: 
@@ -261,4 +249,9 @@ msgstr "Teruskan"
 msgctxt "template"
 msgid "Last updated: @global.deployment_terms_text"
 msgstr "Kemas kini terakhir: @global.deployment_terms_text"
+
+#. type=template
+msgctxt "template"
+msgid "You can only move on and access the app if you provide your consent."
+msgstr "Anda hanya boleh meneruskan dan mengakses aplikasi jika anda memberikan persetujuan anda."
 
